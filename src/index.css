@@ -1,13 +1,42 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500&display=swap');
+
+:root {
+  --bg: #f5f0e8;
+  --surface: #fdfaf4;
+  --surface2: #f0ebe0;
+  --border: #ddd5c0;
+  --border-strong: #c4b89a;
+  --ink: #1a1510;
+  --ink-muted: #6b5f4e;
+  --ink-light: #a0917c;
+  --accent: #c8602a;
+  --accent-light: #f0e4d8;
+  --accent-hover: #a84e20;
+  --green: #3a7d44;
+  --green-light: #d8edd9;
+  --yellow: #b8860b;
+  --yellow-light: #fdf3d0;
+  --red: #b83232;
+  --red-light: #fde8e8;
+  --shadow-sm: 0 1px 3px rgba(26,21,16,0.08);
+  --shadow-md: 0 4px 16px rgba(26,21,16,0.10);
+  --shadow-lg: 0 8px 32px rgba(26,21,16,0.13);
+  --radius: 10px;
+  --radius-sm: 6px;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'DM Sans', sans-serif;
+  --transition: 0.18s ease;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.6;
+  min-height: 100vh;
 }
+
+#root { min-height: 100vh; display: flex; flex-direction: column; }
